@@ -18,7 +18,7 @@ I am interested in how neural signals can be translated into meaningful interact
 
 - Brain-computer interfaces and neural decoding
 - Human-computer interaction
-- Neural signal processing and motor rehabilitation
+- Exoskeletons and motor rehabilitation
 
 # Education
 
