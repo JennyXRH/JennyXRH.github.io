@@ -27,3 +27,8 @@ Undergraduate student · September 2024–Present
 
 **The Experimental High School Attached to Beijing Normal University**, Beijing, China  
 High School Diploma · September 2021–June 2024
+
+# Internships
+
+**Hetang Venture Capital Investment Management**  
+Medical Device Investment Department · Intern · January 2026
