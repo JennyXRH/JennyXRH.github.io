@@ -30,5 +30,5 @@ High School Diploma · September 2021–June 2024
 
 # Internships
 
-**Hetang Venture Capital Investment Management**  
+**Lotus Lake Ventures**  
 Medical Device Investment Department · Intern · January 2026
